@@ -1,0 +1,92 @@
+{
+    "RELIANCE": {
+        "company": "Reliance Industries",
+        "exchange": "NSE",
+        "price": 1250.00,
+        "previous_close": 1200.00
+    },
+    "TCS": {
+        "company": "TATA Consultancy Services",
+        "exchange": "NSE",
+        "price": 3455.00,
+        "previous_close": 3500.00
+    },
+    "INFY": {
+        "company": "INFOSYS",
+        "exchange": "NSE",
+        "price": 1550.00,
+        "previous_close": 1500.00
+    },
+    "HDFCBANK": {
+        "company": "HDFC Bank",
+        "exchange": "NSE",
+        "price": 1770.00,
+        "previous_close": 1700.00
+    },
+    "ITC": {
+        "company": "ITC Limited",
+        "exchange": "NSE",
+        "price": 450.00,
+        "previous_close": 500.00
+    },
+    "ICICIBANK": {
+        "company": "ICICI Bank",
+        "exchange": "NSE",
+        "price": 1280.00,
+        "previous_close": 1255.00
+    },
+    "SBIN": {
+        "company": "State Bank of India",
+        "exchange": "NSE",
+        "price": 820.00,
+        "previous_close": 835.00
+    },
+    "BHARTIARTL": {
+        "company": "Bharti Airtel",
+        "exchange": "NSE",
+        "price": 1640.00,
+        "previous_close": 1610.00
+    },
+    "LT": {
+        "company": "Larsen & Toubro",
+        "exchange": "NSE",
+        "price": 3620.00,
+        "previous_close": 3580.00
+    },
+    "WIPRO": {
+        "company": "Wipro Limited",
+        "exchange": "NSE",
+        "price": 560.00,
+        "previous_close": 545.00
+    },
+    "TATAMOTORS": {
+        "company": "Tata Motors",
+        "exchange": "NSE",
+        "price": 910.00,
+        "previous_close": 925.00
+    },
+    "MARUTI": {
+        "company": "Maruti Suzuki India",
+        "exchange": "NSE",
+        "price": 11450.00,
+        "previous_close": 11300.00
+    },
+    "SUNPHARMA": {
+        "company": "Sun Pharmaceutical Industries",
+        "exchange": "NSE",
+        "price": 1820.00,
+        "previous_close": 1795.00
+    },
+    "ASIANPAINT": {
+        "company": "Asian Paints",
+        "exchange": "NSE",
+        "price": 2480.00,
+        "previous_close": 2520.00
+    },
+    "ADANIENT": {
+        "company": "Adani Enterprises",
+        "exchange": "NSE",
+        "price": 2890.00,
+        "previous_close": 2840.00
+    }
+}
