@@ -1,44 +1,30 @@
 # InvestIQ - Stock Data Management
 
-stocks = {
-        "RELIANCE" : {
-            "company" : "Reliance Industries",
-            "exchange" : "NSE",
-            "price" : 1250.00,
-            "previous_close" : 1200.00
-            },
-        "TCS" : {
-            "company" : "TATA Consultancy Services",
-            "exchange" : "NSE",
-            "price" : 3450.00,
-            "previous_close" : 3500.00
-            },
-        "INFY" : {
-            "company" : "INFOSYS",
-            "exchange" : "NSE",
-            "price" : 1550.00,
-            "previous_close" : 1500.00
-            },
-        "HDFC" : {
-            "company" : "HDFC Bank",
-            "exchange" : "NSE",
-            "price" : 1770.00,
-            "previous_close" : 1700.00
-            },
-        "ITC" : {
-            "company" : "ITC Limited",
-            "exchange" : "NSE",
-            "price" : 450.00,
-            "previous_close" : 500.00
-            }
-        }
+import json 
+from pathlib import Path
+
+# Resolve the project directory independently of the ternminal's current working directory.
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+STOCKS_FILE = PROJECT_ROOT /"data"/"stocks.json"
+
+def load_stocks():
+    with open(STOCKS_FILE, "r",
+              encoding="utf-8") as file:
+        return json.load(file)
 
 def get_all_stocks():
-    return stocks
+    return load_stocks()
 
 def search_stock(symbol):
+    stocks = load_stocks()
     return stocks.get(symbol.upper())
 
 def calculate_percentage_change(price,previous_close):
+    if previous_close == 0 :
+        raise ValueError("Previous close cannot br zero")
+
+    
     change = ((price-previous_close)/(previous_close))*100
     return round(change,2)
