@@ -23,9 +23,8 @@ def search_stock(symbol):
 
 def calculate_percentage_change(price,previous_close):
     if previous_close == 0 :
-        raise ValueError("Previous close cannot br zero")
+        raise ValueError("Previous close cannot be zero")
 
-    
     change = ((price-previous_close)/(previous_close))*100
     return round(change,2)
 
@@ -77,7 +76,10 @@ def get_losers():
 
 def sort_stocks_by_performance():
     stocks = get_all_stocks()
-    sorted_stocks = sorted(stocks.items(), key=lambda item: calculate_percentage_change(item[1]["price"], item[1]["previous_close"]), reverse=True)
+    sorted_stocks = sorted(stocks.items(), 
+                           key=lambda item: calculate_percentage_change(
+                               item[1]["price"], item[1]["previous_close"]), 
+                               reverse=True)
 
     return sorted_stocks
 
